@@ -1,0 +1,1 @@
+https://github.com/stephen430/Philosophy-1.wiki.git
